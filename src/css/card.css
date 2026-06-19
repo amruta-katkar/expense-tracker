@@ -1,0 +1,20 @@
+.card{
+
+background:white;
+
+padding:20px;
+
+margin:15px;
+
+border-radius:10px;
+
+box-shadow:0 2px 8px #ccc;
+
+}
+
+
+.card button{
+
+margin-right:10px;
+
+}
